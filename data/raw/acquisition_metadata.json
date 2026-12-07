@@ -1,0 +1,30 @@
+{
+  "retrieved_at_utc": "2026-12-07T15:19:40.512752+00:00",
+  "publisher": "CMS",
+  "datasets": {
+    "hospital_general_information": {
+      "identifier": "xubh-q36u",
+      "title": "Hospital General Information",
+      "landing_page": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+      "metadata_url": "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/xubh-q36u",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/d3bf87c5505155f549d603688414f3c6_1793059553/Hospital_General_Information_2.csv",
+      "cms_modified": "2026-10-26",
+      "cms_released": "2026-11-12",
+      "file_name": "hospital_general_information.csv",
+      "bytes": 1461350,
+      "sha256": "ff2a82a7149975fb86348e7f901aa3bcd9f3701e8b0ecd0ab34702df193ff559"
+    },
+    "timely_effective_care_hospital": {
+      "identifier": "yv7e-xc69",
+      "title": "Timely and Effective Care - Hospital",
+      "landing_page": "https://data.cms.gov/provider-data/dataset/yv7e-xc69",
+      "metadata_url": "https://data.cms.gov/provider-data/api/1/metastore/schemas/dataset/items/yv7e-xc69",
+      "download_url": "https://data.cms.gov/provider-data/sites/default/files/resources/0437b5494ac61507ad90f2af6b8085a7_1792599910/Timely_and_Effective_Care-Hospital.csv",
+      "cms_modified": "2026-10-19",
+      "cms_released": "2026-11-12",
+      "file_name": "timely_effective_care_hospital.csv",
+      "bytes": 39116886,
+      "sha256": "473241c09b40010baa4b734d0b8bed540d2c275491368da5d08be4f19a019b92"
+    }
+  }
+}

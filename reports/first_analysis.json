@@ -1,0 +1,14 @@
+{
+  "registered_hospitals": 5435,
+  "states_and_territories": 56,
+  "hospitals_with_emergency_services": 4501,
+  "hospitals_reporting_ed_median_time": 4077,
+  "ed_time_reporting_coverage_pct": 75.01,
+  "national_median_ed_minutes_among_reporting_facilities": 149.0,
+  "national_ed_minutes_iqr": [
+    119.0,
+    188.0
+  ],
+  "hospitals_reporting_left_before_seen": 3806,
+  "median_left_before_seen_pct_among_reporting_facilities": 1.0
+}

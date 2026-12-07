@@ -1,0 +1,13 @@
+{
+  "general_information_rows": 5435,
+  "unique_general_facilities": 5435,
+  "timely_effective_care_rows": 161313,
+  "timely_effective_care_facilities": 4655,
+  "selected_measure_rows": 13965,
+  "selected_duplicate_facility_measure_rows": 0,
+  "facilities_with_ed_volume": 3811,
+  "facilities_with_ed_time": 4077,
+  "facilities_with_left_before_seen": 3806,
+  "facilities_with_overall_rating": 3166,
+  "patient_level_records": 0
+}
