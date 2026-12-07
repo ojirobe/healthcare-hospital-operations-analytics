@@ -1,0 +1,29 @@
+{
+  "objective": "Estimate facility-level reported ED median visit minutes from broad facility characteristics",
+  "split_design": "60% train, 20% validation, 20% final test; fixed random split stratified by ED volume category",
+  "temporal_limitation": "The source is a cross-sectional release with no longitudinal snapshots; performance does not estimate future drift.",
+  "target": "OP_18b reported median ED visit minutes",
+  "features": [
+    "state",
+    "hospital_type",
+    "hospital_ownership",
+    "emergency_services",
+    "ed_volume_category"
+  ],
+  "excluded_from_features": [
+    "facility_id",
+    "facility_name",
+    "overall_rating",
+    "left_before_seen_pct"
+  ],
+  "training_rows": 2445,
+  "validation_rows": 816,
+  "test_rows": 816,
+  "selected_max_depth": 4,
+  "validation_mae_minutes": 25.476371140229475,
+  "test_mae_minutes": 25.210107035070745,
+  "test_rmse_minutes": 33.647468131124405,
+  "test_r2": 0.5271756313405334,
+  "median_baseline_test_mae_minutes": 38.713235294117645,
+  "not_for_hospital_ranking_or_clinical_decisions": true
+}

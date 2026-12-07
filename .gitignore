@@ -7,4 +7,5 @@ __pycache__/
 data/raw/*.csv
 data/processed/*.csv
 data/processed/*.db
+reports/sql_results/volume_extract.csv
 

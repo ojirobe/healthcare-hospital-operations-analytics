@@ -1,0 +1,817 @@
+state,hospital_type,hospital_ownership,emergency_services,ed_volume_category,actual_ed_minutes,predicted_ed_minutes,absolute_error_minutes
+TX,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,162.0,113.82906875998712,48.17093124001288
+KY,Acute Care Hospitals,Proprietary,Yes,low,163.0,137.20772000908187,25.792279990918132
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,146.0,148.80675150320658,2.806751503206584
+OR,Acute Care Hospitals,Government - Hospital District or Authority,Yes,medium,152.0,172.9019119500553,20.901911950055307
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,320.0,208.14459269411506,111.85540730588494
+OH,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,92.0,116.12603582351785,24.126035823517853
+SC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,171.0,185.9907814147108,14.990781414710796
+KS,Critical Access Hospitals,Government - Local,Yes,Not reported,89.0,114.46122720729885,25.461227207298847
+CA,Acute Care Hospitals,Voluntary non-profit - Private,No,low,240.0,148.80675150320658,91.19324849679342
+MT,Critical Access Hospitals,Voluntary non-profit - Other,Yes,low,70.0,116.12603582351785,46.12603582351785
+MT,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,126.0,116.12603582351785,9.873964176482147
+NE,Critical Access Hospitals,Government - Hospital District or Authority,No,low,111.0,115.60864169031642,4.608641690316418
+VA,Acute Care Hospitals,Proprietary,Yes,high,126.0,167.0576509606516,41.057650960651614
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,144.0,165.3285337452417,21.328533745241714
+WI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,129.0,168.55058484583884,39.55058484583884
+IN,Acute Care Hospitals,Voluntary non-profit - Church,Yes,Not reported,125.0,169.0597416764984,44.05974167649839
+SD,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,120.0,136.8224877979453,16.822487797945314
+SC,Acute Care Hospitals,Proprietary,Yes,medium,153.0,158.2462084740895,5.246208474089514
+IL,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,140.0,123.7186884661747,16.281311533825303
+KY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,84.0,116.12603582351785,32.12603582351785
+MN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,127.0,116.12603582351785,10.873964176482147
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,253.0,199.84994008925608,53.15005991074392
+NV,Acute Care Hospitals,Proprietary,Yes,Not reported,153.0,153.91373998455555,0.9137399845555478
+NC,Acute Care Hospitals,Government - Hospital District or Authority,Yes,very high,187.0,192.57219306444648,5.5721930644464805
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,160.0,189.5892068806112,29.589206880611187
+IN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,138.0,193.2028018126656,55.2028018126656
+FL,Acute Care Hospitals,Proprietary,Yes,high,104.0,144.5606094523753,40.5606094523753
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,161.0,177.66260694901302,16.662606949013025
+KY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,85.0,116.12603582351785,31.126035823517853
+MS,Acute Care Hospitals,Voluntary non-profit - Church,Yes,low,93.0,131.23597213737648,38.23597213737648
+ND,Acute Care Hospitals,Government - Local,Yes,medium,179.0,169.75952578278446,9.240474217215535
+AR,Critical Access Hospitals,Government - Local,Yes,low,72.0,116.28565183035474,44.28565183035474
+MI,Acute Care Hospitals,Proprietary,Yes,high,198.0,167.0576509606516,30.942349039348386
+GA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,130.0,137.10401139464958,7.104011394649575
+OR,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,196.0,171.75943514892396,24.240564851076044
+OH,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,159.0,189.5892068806112,30.589206880611187
+WV,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,100.0,137.20772000908187,37.20772000908187
+MN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,125.0,116.12603582351785,8.873964176482147
+CA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,187.0,203.88270610099545,16.88270610099545
+ID,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,121.0,117.45101474610172,3.5489852538982802
+GA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,medium,191.0,174.46393211517773,16.536067884822273
+NC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,146.0,177.13054909370769,31.130549093707685
+WA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,121.0,123.7456994897127,2.745699489712706
+KY,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,117.0,137.20772000908187,20.207720009081868
+ND,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,110.0,110.2240365164473,0.22403651644729905
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,190.0,192.7272900627876,2.7272900627876027
+MT,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,154.0,116.12603582351785,37.87396417648215
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,201.0,199.84994008925608,1.15005991074392
+ND,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,87.0,110.2240365164473,23.2240365164473
+NE,Critical Access Hospitals,Government - Local,Yes,low,110.0,115.7682576971533,5.768257697153302
+UT,Acute Care Hospitals,Proprietary,Yes,low,140.0,124.28566669659239,15.714333303407614
+SD,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,120.0,187.85667844910535,67.85667844910535
+MA,Acute Care Hospitals,Proprietary,Yes,high,232.0,206.11609738635786,25.883902613642135
+CA,Acute Care Hospitals,Proprietary,Yes,medium,144.0,161.80465184134553,17.80465184134553
+ME,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,131.0,132.15162077823393,1.1516207782339336
+WI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,146.0,116.4503396583526,29.549660341647396
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,140.0,165.3285337452417,25.328533745241714
+FL,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,110.0,118.98995499794246,8.989954997942462
+AL,Acute Care Hospitals,Government - Hospital District or Authority,Yes,very high,207.0,196.5345200133182,10.4654799866818
+ND,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,96.0,110.2240365164473,14.224036516447299
+LA,Acute Care Hospitals,Proprietary,Yes,low,144.0,120.54851609373048,23.451483906269516
+WA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,166.0,197.97396037979388,31.97396037979388
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,207.0,218.4012509226428,11.401250922642788
+NY,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,242.0,226.62493431978982,15.375065680210184
+MN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,118.0,116.12603582351785,1.873964176482147
+VA,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,212.0,187.6016089725551,24.398391027444887
+NV,Acute Care Hospitals,Proprietary,Yes,medium,142.0,158.65880109004277,16.658801090042772
+WI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,176.0,168.55058484583884,7.449415154161159
+IN,Acute Care Hospitals,Government - Local,Yes,low,147.0,132.7883354965917,14.211664503408286
+IN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,127.0,116.91762120246484,10.082378797535156
+IL,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,112.0,119.82055185334578,7.820551853345776
+UT,Acute Care Hospitals,Proprietary,Yes,low,117.0,124.28566669659239,7.285666696592386
+SD,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,122.0,115.74080361238131,6.259196387618687
+ID,Critical Access Hospitals,Government - Local,Yes,Not reported,122.0,117.6106307529386,4.389369247061396
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,264.0,191.8120601717714,72.1879398282286
+ID,Acute Care Hospitals,Proprietary,Yes,medium,212.0,157.67658870643376,54.32341129356624
+OH,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,150.0,116.12603582351785,33.87396417648215
+WY,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,106.0,137.20772000908187,31.207720009081868
+VA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,188.0,137.20772000908187,50.79227999091813
+NC,Acute Care Hospitals,Government - State,Yes,very high,205.0,217.67679389659,12.676793896589999
+CA,Acute Care Hospitals,Government - Local,Yes,very high,223.0,202.71837263397384,20.281627366026157
+IA,Critical Access Hospitals,Government - Local,Yes,low,99.0,116.28565183035474,17.285651830354738
+MA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,258.0,234.76417074645238,23.23582925354762
+IL,Acute Care Hospitals,Government - Local,Yes,medium,190.0,177.9760643599736,12.023935640026394
+TX,Acute Care Hospitals,Proprietary,Yes,high,156.0,159.87959404883296,3.8795940488329563
+NC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,167.0,201.01355731837106,34.013557318371056
+MA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,226.0,234.76417074645238,8.764170746452379
+GA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,194.0,192.30601530494837,1.6939846950516255
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,139.0,148.80675150320658,9.806751503206584
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,140.0,189.5892068806112,49.58920688061119
+NY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,78.0,118.875206550742,40.87520655074201
+WA,Acute Care Hospitals,Voluntary non-profit - Other,No,very high,210.0,197.97396037979388,12.02603962020612
+SC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,132.0,185.9907814147108,53.990781414710796
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,144.0,172.90537653408722,28.905376534087225
+VA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,237.0,196.5345200133182,40.4654799866818
+CA,Acute Care Hospitals,Proprietary,Yes,medium,140.0,161.80465184134553,21.80465184134553
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,335.0,218.4012509226428,116.59874907735721
+TX,Acute Care Hospitals,Government - Hospital District or Authority,Yes,very high,206.0,191.8120601717714,14.187939828228593
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,229.0,189.5892068806112,39.41079311938881
+MI,Critical Access Hospitals,Government - Local,Yes,low,110.0,116.28565183035474,6.2856518303547375
+TN,Acute Care Hospitals,Government - Hospital District or Authority,Yes,very high,228.0,196.5345200133182,31.4654799866818
+OK,Acute Care Hospitals,Proprietary,Yes,low,114.0,118.85700118883707,4.857001188837074
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,242.0,183.17285768006454,58.82714231993546
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,155.0,155.56428298424078,0.5642829842407764
+MN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,207.0,196.5345200133182,10.4654799866818
+NC,Acute Care Hospitals,Government - Local,Yes,very high,265.0,201.56504069753677,63.43495930246323
+AL,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,156.0,116.12603582351785,39.87396417648215
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,212.0,191.8120601717714,20.187939828228593
+CA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,medium,157.0,136.24740202706843,20.752597972931568
+LA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,very high,151.0,189.01092438086678,38.01092438086678
+AL,Acute Care Hospitals,Government - Hospital District or Authority,Yes,high,146.0,187.6016089725551,41.60160897255511
+AZ,Critical Access Hospitals,Voluntary non-profit - Other,No,low,140.0,117.27804377153359,22.72195622846641
+TX,Critical Access Hospitals,Physician,Yes,Not reported,104.0,115.85804028018276,11.858040280182763
+TX,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,126.0,128.70028240764407,2.7002824076440675
+AL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,130.0,137.20772000908187,7.207720009081868
+VA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,152.0,196.5345200133182,44.5345200133182
+FL,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,130.0,118.98995499794246,11.010045002057538
+NC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,183.0,201.01355731837106,18.013557318371056
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,248.0,199.21168165335197,48.788318346648026
+NV,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,115.0,116.12603582351785,1.126035823517853
+NH,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,111.0,149.65137563004447,38.65137563004447
+SD,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,80.0,115.74080361238131,35.74080361238131
+CO,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,124.0,119.02110658313062,4.978893416869383
+KY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,182.0,169.75952578278446,12.240474217215535
+NH,Acute Care Hospitals,Proprietary,Yes,low,129.0,118.77520967134811,10.224790328651892
+AZ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,142.0,204.4014611573673,62.401461157367294
+IA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,109.0,116.12603582351785,7.126035823517853
+CT,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,152.0,196.5345200133182,44.5345200133182
+FL,Acute Care Hospitals,Proprietary,Yes,very high,141.0,131.2771232526659,9.722876747334112
+IA,Critical Access Hospitals,Government - Local,Yes,Not reported,120.0,116.40265487418152,3.597345125818478
+CA,Acute Care Hospitals,Government - Hospital District or Authority,No,medium,123.0,172.90537653408722,49.905376534087225
+NE,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,118.0,136.69032587588043,18.690325875880433
+AZ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,170.0,175.7881924349544,5.7881924349543965
+NC,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,170.0,177.6820324728734,7.682032472873402
+TX,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,98.0,127.02061175441757,29.020611754417573
+WA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,145.0,160.59451242537708,15.594512425377076
+AL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,100.0,137.20772000908187,37.20772000908187
+FL,Critical Access Hospitals,Voluntary non-profit - Other,Yes,low,147.0,118.98995499794246,28.010045002057538
+WA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,255.0,197.97396037979388,57.02603962020612
+WI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,188.0,168.55058484583884,19.44941515416116
+NM,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,93.0,133.00969902098117,40.009699020981174
+TX,Acute Care Hospitals,Proprietary,Yes,low,112.0,128.70028240764407,16.700282407644067
+ND,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,122.0,110.2240365164473,11.775963483552701
+AZ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,96.0,204.4014611573673,108.4014611573673
+NV,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,82.0,116.12603582351785,34.12603582351785
+ID,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,107.0,117.45101474610172,10.45101474610172
+IL,Acute Care Hospitals,Government - Local,Yes,low,123.0,164.6786384595331,41.67863845953309
+IN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,132.0,116.91762120246484,15.082378797535156
+PA,Acute Care Hospitals,Voluntary non-profit - Private,No,medium,121.0,185.6257928296789,64.62579282967889
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,197.0,208.14459269411506,11.144592694115062
+TN,Acute Care Hospitals,Proprietary,Yes,very high,118.0,154.85910737300543,36.85910737300543
+TX,Acute Care Hospitals,Proprietary,Yes,very high,131.0,147.38958265718273,16.38958265718273
+IA,Critical Access Hospitals,Voluntary non-profit - Other,Yes,Not reported,91.0,116.24303886734464,25.243038867344637
+TN,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,135.0,116.12603582351785,18.873964176482147
+HI,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,156.0,167.67469027264815,11.67469027264815
+CO,Acute Care Hospitals,Proprietary,Yes,medium,128.0,150.27845151197846,22.27845151197846
+TN,Acute Care Hospitals,Government - Local,Yes,high,199.0,187.6016089725551,11.398391027444887
+TN,Acute Care Hospitals,Government - Local,Yes,low,124.0,137.20772000908187,13.207720009081868
+CA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,198.0,203.88270610099545,5.882706100995449
+WI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,140.0,108.74451162958792,31.25548837041208
+OH,Critical Access Hospitals,Government - Local,Yes,Not reported,74.0,116.40265487418152,42.40265487418152
+UT,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,120.0,117.26975117697832,2.7302488230216824
+WI,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,133.0,168.55058484583884,35.55058484583884
+VA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,110.0,169.75952578278446,59.759525782784465
+MT,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,140.0,116.12603582351785,23.873964176482147
+IL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,157.0,177.9760643599736,20.976064359973606
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,131.0,151.39438108507042,20.39438108507042
+NV,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,96.0,116.12603582351785,20.126035823517853
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,178.0,169.75952578278446,8.240474217215535
+IL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,160.0,177.9760643599736,17.976064359973606
+NC,Acute Care Hospitals,Proprietary,Yes,high,176.0,173.15606272936614,2.843937270633859
+AR,Critical Access Hospitals,Government - Local,Yes,low,103.0,116.28565183035474,13.285651830354738
+GA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,118.0,137.10401139464958,19.104011394649575
+FL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,185.0,181.18396909728426,3.816030902715738
+KS,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,114.0,114.18460815663518,0.1846081566351785
+MI,Critical Access Hospitals,Voluntary non-profit - Church,Yes,low,99.0,116.12603582351785,17.126035823517853
+OH,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,110.0,187.6016089725551,77.60160897255511
+IA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,116.0,116.12603582351785,0.12603582351785292
+MS,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,90.0,96.93846189941516,6.9384618994151595
+AZ,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,133.0,122.15470247568778,10.845297524312215
+MA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,174.0,202.57197178738807,28.571971787388065
+WA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,203.0,125.29119386020872,77.70880613979128
+OK,Critical Access Hospitals,Government - Local,Yes,Not reported,114.0,100.1370749660607,13.862925033939305
+LA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,112.0,129.1570289610733,17.15702896107331
+MS,Critical Access Hospitals,Government - State,Yes,low,99.0,100.07061472335275,1.0706147233527474
+IA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,109.0,116.12603582351785,7.126035823517853
+CO,Acute Care Hospitals,Voluntary non-profit - Church,No,medium,161.0,166.9766387605343,5.976638760534314
+CA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,126.0,122.19769584130945,3.8023041586905464
+IL,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,262.0,208.19891768485766,53.80108231514234
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,148.0,151.39438108507042,3.394381085070421
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,163.0,162.43347114965152,0.566528850348476
+PA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,126.0,185.6257928296789,59.625792829678886
+WI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,88.0,116.4503396583526,28.450339658352604
+NC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,232.0,201.01355731837106,30.986442681628944
+MN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,99.0,116.12603582351785,17.126035823517853
+IN,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,164.0,166.42780758213186,2.4278075821318623
+NE,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,128.0,115.60864169031642,12.391358309683582
+NE,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,120.0,115.60864169031642,4.391358309683582
+WV,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,224.0,187.6016089725551,36.39839102744489
+GA,Critical Access Hospitals,Proprietary,Yes,low,116.0,116.02232720908569,0.022327209085688082
+CA,Acute Care Hospitals,Government - Local,Yes,very high,286.0,202.71837263397384,83.28162736602616
+MT,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,156.0,187.6016089725551,31.601608972555113
+FL,Acute Care Hospitals,Proprietary,Yes,medium,99.0,138.7747069721756,39.77470697217561
+SD,Critical Access Hospitals,Government - Local,Yes,low,102.0,115.9004196192182,13.900419619218198
+KS,Critical Access Hospitals,Government - Local,Yes,low,139.0,114.34422416347206,24.655775836527937
+IN,Acute Care Hospitals,Government - Local,Yes,low,123.0,132.7883354965917,9.788335496591714
+OK,Critical Access Hospitals,Government - Local,Yes,low,112.0,104.57279863979889,7.42720136020111
+HI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,87.0,93.282121864895,6.282121864895004
+NV,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,106.0,116.12603582351785,10.126035823517853
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,203.0,183.17061693501236,19.82938306498764
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,248.0,199.21168165335197,48.788318346648026
+CA,Acute Care Hospitals,Proprietary,Yes,low,159.0,149.98384241948355,9.016157580516449
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,132.0,177.66260694901302,45.662606949013025
+CA,Acute Care Hospitals,Proprietary,Yes,low,278.0,149.98384241948355,128.01615758051645
+IL,Critical Access Hospitals,Government - Local,Yes,low,144.0,123.87830447301158,20.121695526988418
+VA,Acute Care Hospitals,Proprietary,Yes,very high,164.0,154.85910737300543,9.140892626994571
+PA,Acute Care Hospitals,Proprietary,Yes,medium,186.0,165.3103520585531,20.689647941446907
+IA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,167.0,137.20772000908187,29.792279990918132
+IL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,Not reported,178.0,179.59816878804278,1.5981687880427842
+AZ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,195.0,175.7881924349544,19.211807565045603
+AL,Acute Care Hospitals,Proprietary,Yes,low,172.0,137.20772000908187,34.79227999091813
+IN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,137.0,116.91762120246484,20.082378797535156
+ME,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,200.0,144.85181448587056,55.14818551412944
+IA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,99.0,116.24303886734464,17.243038867344637
+GA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,very high,343.0,201.23892634571146,141.76107365428854
+TX,Critical Access Hospitals,Government - Hospital District or Authority,No,Not reported,109.0,113.82906875998712,4.829068759987123
+AZ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,185.0,204.4014611573673,19.401461157367294
+IN,Acute Care Hospitals,Proprietary,Yes,medium,147.0,155.32708288939017,8.32708288939017
+WI,Acute Care Hospitals,Government - Hospital District or Authority,Yes,very high,220.0,196.14658932905934,23.85341067094066
+MO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,170.0,136.21680885096788,33.78319114903212
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,178.0,199.84994008925608,21.84994008925608
+MS,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,137.0,157.57133096109598,20.57133096109598
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,198.0,202.71837263397384,4.718372633973843
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,194.0,218.4012509226428,24.401250922642788
+MA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,212.0,202.57197178738807,9.428028212611935
+WA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,106.0,125.29119386020872,19.291193860208722
+AL,Acute Care Hospitals,Proprietary,Yes,low,108.0,137.20772000908187,29.207720009081868
+TX,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,158.0,127.02061175441757,30.979388245582427
+WI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,93.0,116.4503396583526,23.450339658352604
+CA,Acute Care Hospitals,Government - Local,Yes,high,211.0,192.7272900627876,18.272709937212397
+MT,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,148.0,137.20772000908187,10.792279990918132
+MD,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,257.0,209.36862452638985,47.63137547361015
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,214.0,226.62493431978982,12.624934319789816
+TX,Acute Care Hospitals,Proprietary,Yes,Not reported,186.0,147.42426019862404,38.57573980137596
+PA,Acute Care Hospitals,Proprietary,Yes,medium,166.0,165.3103520585531,0.689647941446907
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,226.0,169.75952578278446,56.240474217215535
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,Not reported,169.0,167.96046783960824,1.039532160391758
+NE,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,126.0,115.60864169031642,10.391358309683582
+MT,Acute Care Hospitals,Proprietary,Yes,low,145.0,137.20772000908187,7.792279990918132
+MO,Acute Care Hospitals,Government - Local,Yes,medium,194.0,174.97424531811504,19.025754681884962
+IN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,220.0,193.2028018126656,26.797198187334402
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,175.0,183.17285768006454,8.172857680064538
+NY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,73.0,118.875206550742,45.87520655074201
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,166.0,177.66260694901302,11.662606949013025
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,203.0,172.90537653408722,30.094623465912775
+TN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,267.0,196.5345200133182,70.4654799866818
+MS,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,254.0,181.46774613034458,72.53225386965542
+NC,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,222.0,126.40041457907412,95.59958542092588
+WI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,228.0,168.55058484583884,59.44941515416116
+SC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,164.0,169.3469331668312,5.346933166831207
+FL,Acute Care Hospitals,Proprietary,Yes,very high,136.0,131.2771232526659,4.722876747334112
+FL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,143.0,181.18396909728426,38.18396909728426
+LA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,174.0,187.85837402265193,13.85837402265193
+FL,Acute Care Hospitals,Voluntary non-profit - Other,Yes,Not reported,182.0,156.52285278371448,25.477147216285516
+AL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,209.0,169.75952578278446,39.240474217215535
+MO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,192.0,174.97424531811504,17.025754681884962
+NM,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,208.0,182.45391205872238,25.54608794127762
+CA,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,150.0,202.71837263397384,52.71837263397384
+MO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,168.0,136.21680885096788,31.78319114903212
+SC,Acute Care Hospitals,Government - Hospital District or Authority,Yes,very high,193.0,196.12192739736494,3.121927397364942
+AR,Critical Access Hospitals,Government - Local,Yes,low,113.0,116.28565183035474,3.2856518303547375
+CA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,medium,154.0,172.90537653408722,18.905376534087225
+CA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,365.0,203.88270610099545,161.11729389900455
+GA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,230.0,192.30601530494837,37.693984695051626
+IL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,185.0,164.6786384595331,20.32136154046691
+TX,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,104.0,127.02061175441757,23.020611754417573
+IA,Critical Access Hospitals,Government - Local,Yes,low,134.0,116.28565183035474,17.714348169645262
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,221.0,187.6016089725551,33.39839102744489
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,164.0,187.6016089725551,23.601608972555113
+OH,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,199.0,169.75952578278446,29.240474217215535
+CA,Acute Care Hospitals,Government - State,Yes,high,318.0,193.59369202947428,124.40630797052572
+SC,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,156.0,169.3469331668312,13.346933166831207
+NY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,100.0,118.875206550742,18.875206550742007
+IN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,186.0,133.87600180842927,52.123998191570735
+KS,Critical Access Hospitals,Voluntary non-profit - Other,Yes,Not reported,111.0,114.30161120046196,3.301611200461963
+MO,Critical Access Hospitals,Government - Local,Yes,Not reported,131.0,122.36791905467595,8.632080945324049
+NH,Acute Care Hospitals,Voluntary non-profit - Private,No,high,255.0,220.86931728901905,34.13068271098095
+AZ,Acute Care Hospitals,Proprietary,Yes,low,152.0,141.02075324381113,10.979246756188871
+IL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,209.0,195.81814754974425,13.181852450255747
+ME,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,237.0,190.57352610798432,46.42647389201568
+LA,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,168.0,187.69549553865411,19.695495538654114
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,145.0,191.8120601717714,46.81206017177141
+WY,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,142.0,116.24303886734464,25.756961132655363
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,165.0,177.66260694901302,12.662606949013025
+NH,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,110.0,149.65137563004447,39.65137563004447
+AL,Acute Care Hospitals,Proprietary,Yes,low,98.0,137.20772000908187,39.20772000908187
+TX,Acute Care Hospitals,Proprietary,Yes,low,113.0,128.70028240764407,15.700282407644067
+SD,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,114.0,115.74080361238131,1.7408036123813133
+IN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,184.0,193.2028018126656,9.202801812665598
+MO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,237.0,193.4484134645307,43.55158653546931
+KS,Critical Access Hospitals,Voluntary non-profit - Church,Yes,low,87.0,114.18460815663518,27.18460815663518
+KS,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,138.0,114.18460815663518,23.81539184336482
+IL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,188.0,177.9760643599736,10.023935640026394
+MN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,157.0,116.12603582351785,40.87396417648215
+IL,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,93.0,123.7186884661747,30.718688466174697
+WA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,110.0,123.7456994897127,13.745699489712706
+MN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,97.0,116.12603582351785,19.126035823517853
+ME,Acute Care Hospitals,Voluntary non-profit - Other,Yes,high,186.0,199.1684522487422,13.168452248742199
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,176.0,226.62493431978982,50.624934319789816
+MI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,85.0,116.12603582351785,31.126035823517853
+MN,Acute Care Hospitals,Voluntary non-profit - Other,No,medium,147.0,169.75952578278446,22.759525782784465
+OR,Critical Access Hospitals,Voluntary non-profit - Church,Yes,low,105.0,121.33880585429534,16.338805854295344
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,196.0,191.8120601717714,4.187939828228593
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,148.0,177.66260694901302,29.662606949013025
+TX,Acute Care Hospitals,Proprietary,Yes,low,132.0,128.70028240764407,3.2997175923559325
+CO,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,116.0,119.02110658313062,3.021106583130617
+FL,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,154.0,155.98028141103632,1.9802814110363158
+MO,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,99.0,115.13512466540392,16.13512466540392
+MA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,269.0,202.57197178738807,66.42802821261193
+NE,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,132.0,115.60864169031642,16.391358309683582
+AL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,190.0,169.75952578278446,20.240474217215535
+NE,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,100.0,115.60864169031642,15.608641690316418
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,184.0,169.75952578278446,14.240474217215535
+IL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,195.0,177.9760643599736,17.023935640026394
+IA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,135.0,116.12603582351785,18.873964176482147
+TN,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,164.0,169.75952578278446,5.759525782784465
+IA,Critical Access Hospitals,Government - Local,Yes,low,74.0,116.28565183035474,42.28565183035474
+IL,Acute Care Hospitals,Voluntary non-profit - Other,No,medium,261.0,177.9760643599736,83.0239356400264
+AL,Acute Care Hospitals,Proprietary,Yes,high,149.0,167.0576509606516,18.057650960651614
+MN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,118.0,169.75952578278446,51.759525782784465
+MO,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,173.0,115.13512466540392,57.86487533459608
+LA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,107.0,111.38054851083294,4.380548510832938
+CT,Acute Care Hospitals,Government - Local,Yes,high,254.0,187.6016089725551,66.39839102744489
+MS,Critical Access Hospitals,Voluntary non-profit - Other,Yes,low,79.0,93.74381154966744,14.743811549667441
+FL,Acute Care Hospitals,Proprietary,Yes,very high,112.0,131.2771232526659,19.277123252665888
+TX,Acute Care Hospitals,Proprietary,Yes,low,115.0,128.70028240764407,13.700282407644067
+CA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,112.0,122.19769584130945,10.197695841309454
+LA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,82.0,129.1570289610733,47.15702896107331
+GA,Acute Care Hospitals,Proprietary,Yes,medium,141.0,163.36320742243603,22.363207422436034
+FL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,172.0,175.67371836623275,3.673718366232748
+GA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,204.0,199.9402597151792,4.059740284820805
+AL,Acute Care Hospitals,Proprietary,Yes,medium,158.0,158.65880109004277,0.6588010900427719
+IA,Critical Access Hospitals,Government - Local,Yes,Not reported,145.0,116.40265487418152,28.597345125818478
+IA,Critical Access Hospitals,Government - Local,Yes,low,113.0,116.28565183035474,3.2856518303547375
+LA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,147.0,159.2328482758943,12.232848275894298
+ND,Critical Access Hospitals,Government - Federal,Yes,low,94.0,108.7512249830529,14.751224983052893
+WI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,159.0,168.55058484583884,9.550584845838841
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,220.0,218.4012509226428,1.598749077357212
+ID,Critical Access Hospitals,Government - Local,Yes,low,105.0,116.28565183035474,11.285651830354738
+MS,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,202.0,181.1195841137061,20.88041588629389
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,164.0,165.3285337452417,1.3285337452417139
+MT,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,136.0,116.24303886734464,19.756961132655363
+KY,Acute Care Hospitals,Government - State,Yes,very high,217.0,208.7311106117113,8.268889388288699
+ND,Critical Access Hospitals,Voluntary non-profit - Church,Yes,low,100.0,111.39919369402699,11.399193694026991
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,265.0,218.4012509226428,46.59874907735721
+TX,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,126.0,113.45738468576437,12.542615314235633
+WI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,170.0,196.14658932905934,26.14658932905934
+NV,Critical Access Hospitals,Proprietary,Yes,medium,179.0,132.447672311653,46.55232768834699
+MD,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,176.0,244.8957886269408,68.8957886269408
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,193.0,196.5345200133182,3.5345200133182004
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,174.0,196.5345200133182,22.5345200133182
+NY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,117.0,118.875206550742,1.875206550742007
+GA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,medium,132.0,137.80595760815893,5.805957608158934
+AZ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,213.0,175.7881924349544,37.2118075650456
+TN,Acute Care Hospitals,Voluntary non-profit - Other,No,medium,167.0,169.75952578278446,2.759525782784465
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,165.0,218.4012509226428,53.40125092264279
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,127.0,191.8120601717714,64.8120601717714
+GA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,156.0,192.30601530494837,36.306015304948374
+OK,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,89.0,117.75916876537799,28.759168765377993
+CA,Acute Care Hospitals,Voluntary non-profit - Church,No,very high,195.0,202.71837263397384,7.718372633973843
+WA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,high,198.0,189.0410493390308,8.958950660969208
+AL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,161.0,169.75952578278446,8.759525782784465
+MI,Acute Care Hospitals,Proprietary,Yes,medium,154.0,158.65880109004277,4.658801090042772
+GU,Acute Care Hospitals,Government - Local,Yes,Not reported,142.0,172.391459877151,30.391459877150993
+ID,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,147.0,116.12603582351785,30.873964176482147
+IA,Acute Care Hospitals,Government - Local,Yes,low,134.0,137.20772000908187,3.207720009081868
+SC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,175.0,169.3469331668312,5.653066833168793
+WA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,139.0,123.7456994897127,15.254300510287294
+MI,Acute Care Hospitals,Voluntary non-profit - Church,Yes,low,168.0,137.20772000908187,30.792279990918132
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,256.0,208.14459269411506,47.85540730588494
+IN,Critical Access Hospitals,Government - Local,Yes,low,134.0,116.91762120246484,17.082378797535156
+AZ,Acute Care Hospitals,Proprietary,Yes,very high,175.0,159.58719409933468,15.412805900665319
+IL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,164.0,195.81814754974425,31.818147549744253
+GA,Acute Care Hospitals,Voluntary non-profit - Other,No,very high,184.0,199.9402597151792,15.940259715179195
+MI,Critical Access Hospitals,Voluntary non-profit - Church,Yes,low,128.0,116.12603582351785,11.873964176482147
+VA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,162.0,196.5345200133182,34.5345200133182
+WA,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,201.0,189.0410493390308,11.958950660969208
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,149.0,169.75952578278446,20.759525782784465
+TX,Acute Care Hospitals,Proprietary,Yes,medium,147.0,151.4807441782241,4.480744178224114
+AR,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,121.0,116.12603582351785,4.873964176482147
+IL,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,181.0,119.82055185334578,61.179448146654224
+KY,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,179.0,137.20772000908187,41.79227999091813
+TN,Acute Care Hospitals,Proprietary,Yes,medium,161.0,158.65880109004277,2.341198909957228
+WI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,152.0,116.4503396583526,35.549660341647396
+CO,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,103.0,115.63481244178068,12.634812441780682
+CA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,96.0,121.36871995757723,25.368719957577227
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,167.0,185.6257928296789,18.625792829678886
+TX,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,120.0,113.82906875998712,6.170931240012877
+NE,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,124.0,115.60864169031642,8.391358309683582
+ID,Critical Access Hospitals,Voluntary non-profit - Private,No,Not reported,118.0,117.45101474610172,0.5489852538982802
+IL,Critical Access Hospitals,Proprietary,Yes,low,135.0,123.7186884661747,11.281311533825303
+AL,Acute Care Hospitals,Proprietary,Yes,low,118.0,137.20772000908187,19.207720009081868
+IL,Acute Care Hospitals,Proprietary,Yes,medium,233.0,166.8753396672319,66.12466033276809
+AZ,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,186.0,203.02432099987882,17.024320999878825
+TN,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,192.0,137.20772000908187,54.79227999091813
+SC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,136.0,169.3469331668312,33.34693316683121
+MD,Acute Care - Department of Defense,Department of Defense,Yes,medium,183.0,171.4178176993073,11.582182300692693
+TX,Acute Care Hospitals,Proprietary,Yes,very high,131.0,147.38958265718273,16.38958265718273
+WI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,189.0,183.9989135040814,5.001086495918599
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,142.0,185.6257928296789,43.625792829678886
+WA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,139.0,171.19896614926014,32.198966149260144
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,232.0,185.6257928296789,46.374207170321114
+LA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,189.0,111.38054851083294,77.61945148916706
+MN,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,142.0,116.12603582351785,25.873964176482147
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,121.0,151.39438108507042,30.39438108507042
+PA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,high,312.0,199.21168165335197,112.78831834664803
+AL,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,119.0,137.20772000908187,18.207720009081868
+KS,Critical Access Hospitals,Proprietary,No,low,104.0,114.18460815663518,10.184608156635178
+TX,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,114.0,113.82906875998712,0.17093124001287663
+FL,Acute Care Hospitals,Proprietary,Yes,high,99.0,144.5606094523753,45.5606094523753
+KY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,235.0,196.5345200133182,38.4654799866818
+NE,Acute Care Hospitals,Physician,Yes,low,103.0,136.69032587588043,33.69032587588043
+TN,Acute Care Hospitals,Proprietary,Yes,very high,186.0,154.85910737300543,31.14089262699457
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,149.0,202.71837263397384,53.71837263397384
+TN,Acute Care Hospitals,Proprietary,Yes,Not reported,171.0,153.91373998455555,17.086260015444452
+OK,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,200.0,151.8167363703024,48.18326362969759
+FL,Acute Care Hospitals,Government - Hospital District or Authority,Yes,very high,235.0,181.18396909728426,53.81603090271574
+WV,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,85.0,137.20772000908187,52.20772000908187
+IN,Acute Care Hospitals,Government - Local,Yes,medium,172.0,165.3401412702943,6.6598587297056895
+MN,Critical Access Hospitals,Government - Local,Yes,Not reported,131.0,116.40265487418152,14.597345125818478
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,232.0,185.6257928296789,46.374207170321114
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,199.0,185.6257928296789,13.374207170321114
+CA,Acute Care Hospitals,Proprietary,Yes,very high,185.0,174.11871542358531,10.881284576414686
+TX,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,90.0,113.82906875998712,23.829068759987123
+WV,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,216.0,187.6016089725551,28.398391027444887
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,236.0,187.6016089725551,48.39839102744489
+GA,Acute Care Hospitals,Voluntary non-profit - Private,No,very high,220.0,201.23892634571146,18.761073654288538
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,224.0,177.66260694901302,46.337393050986975
+CA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,144.0,122.19769584130945,21.802304158690546
+OK,Acute Care Hospitals,Proprietary,Yes,medium,146.0,134.5999911511151,11.400008848884909
+WA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,134.0,123.7456994897127,10.254300510287294
+WY,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,195.0,169.75952578278446,25.240474217215535
+NV,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,168.0,187.6016089725551,19.601608972555113
+AK,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,175.0,169.75952578278446,5.240474217215535
+AR,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,165.0,196.5345200133182,31.5345200133182
+MT,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,143.0,169.75952578278446,26.759525782784465
+TX,Acute Care Hospitals,Voluntary non-profit - Private,No,Not reported,246.0,167.96046783960824,78.03953216039176
+TX,Acute Care Hospitals,Proprietary,Yes,low,138.0,128.70028240764407,9.299717592355933
+ND,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,179.0,169.75952578278446,9.240474217215535
+TX,Acute Care Hospitals,Proprietary,Yes,medium,148.0,151.4807441782241,3.480744178224114
+MS,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,118.0,131.23597213737648,13.235972137376478
+PA,Acute Care Hospitals,Proprietary,Yes,low,146.0,137.00260012488425,8.997399875115747
+CO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,148.0,161.37917620472015,13.379176204720153
+TX,Acute Care Hospitals,Proprietary,Yes,medium,126.0,151.4807441782241,25.480744178224114
+WI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,173.0,196.14658932905934,23.14658932905934
+HI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,80.0,94.69285052128883,14.692850521288833
+IL,Acute Care Hospitals,Voluntary non-profit - Church,No,medium,158.0,177.9760643599736,19.976064359973606
+NV,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,147.0,116.12603582351785,30.873964176482147
+IL,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,128.0,164.6786384595331,36.67863845953309
+IL,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,114.0,123.7186884661747,9.718688466174697
+MN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,168.0,116.12603582351785,51.87396417648215
+NE,Critical Access Hospitals,Government - Local,Yes,low,92.0,115.7682576971533,23.768257697153302
+CA,Critical Access Hospitals,Voluntary non-profit - Other,No,low,116.0,121.3238282468419,5.323828246841899
+KY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,104.0,116.12603582351785,12.126035823517853
+MS,Acute Care Hospitals,Government - State,Yes,very high,196.0,194.41057471209922,1.5894252879007809
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,115.0,169.75952578278446,54.759525782784465
+NY,Acute Care Hospitals,Government - State,Yes,very high,136.0,233.88075569338991,97.88075569338991
+IA,Critical Access Hospitals,Government - Local,Yes,low,119.0,116.28565183035474,2.7143481696452625
+WI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,medium,112.0,131.89261033882005,19.89261033882005
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,185.0,199.84994008925608,14.84994008925608
+KY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,215.0,187.6016089725551,27.398391027444887
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,158.0,202.71837263397384,44.71837263397384
+OK,Acute Care Hospitals,Government - Hospital District or Authority,Yes,medium,156.0,145.1378078531664,10.862192146833593
+KS,Critical Access Hospitals,Government - Local,Yes,Not reported,156.0,114.46122720729885,41.53877279270115
+MA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,306.0,234.76417074645238,71.23582925354762
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,207.0,199.84994008925608,7.15005991074392
+MI,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,93.0,137.20772000908187,44.20772000908187
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,271.0,208.14459269411506,62.85540730588494
+CA,Acute Care Hospitals,Proprietary,Yes,medium,235.0,161.80465184134553,73.19534815865447
+MA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,194.0,202.57197178738807,8.571971787388065
+TX,Acute Care Hospitals,Physician,Yes,medium,174.0,169.25244089040436,4.747559109595642
+MN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,115.0,137.20772000908187,22.207720009081868
+AL,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,127.0,137.20772000908187,10.207720009081868
+WV,Critical Access Hospitals,Voluntary non-profit - Other,Yes,low,105.0,116.12603582351785,11.126035823517853
+CT,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,212.0,196.5345200133182,15.4654799866818
+KS,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,117.0,114.18460815663518,2.8153918433648215
+NH,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,88.0,149.65137563004447,61.65137563004447
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,159.0,185.6257928296789,26.625792829678886
+ND,Critical Access Hospitals,Voluntary non-profit - Church,Yes,low,156.0,111.39919369402699,44.60080630597301
+TX,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,140.0,191.8120601717714,51.81206017177141
+CA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,124.0,122.19769584130945,1.8023041586905464
+CA,Acute Care Hospitals,Proprietary,Yes,high,170.0,172.1833320508841,2.183332050884104
+WI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,181.0,137.53202384391665,43.46797615608335
+MN,Critical Access Hospitals,Voluntary non-profit - Private,No,low,140.0,116.12603582351785,23.873964176482147
+NC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,174.0,177.13054909370769,3.1305490937076854
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,152.0,192.7272900627876,40.7272900627876
+MN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,164.0,169.75952578278446,5.759525782784465
+NE,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,136.0,115.60864169031642,20.391358309683582
+AR,Acute Care Hospitals,Proprietary,Yes,medium,164.0,158.65880109004277,5.341198909957228
+NV,Acute Care Hospitals,Proprietary,Yes,very high,170.0,154.85910737300543,15.140892626994571
+TX,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,92.0,113.45738468576437,21.457384685764367
+IN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,252.0,193.2028018126656,58.7971981873344
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,Not reported,214.0,172.391459877151,41.60854012284901
+NM,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,140.0,133.00969902098117,6.990300979018826
+TX,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,117.0,113.82906875998712,3.1709312400128766
+WV,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,116.0,116.12603582351785,0.12603582351785292
+NC,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,109.0,127.6420920798497,18.642092079849704
+MI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,102.0,116.12603582351785,14.126035823517853
+ND,Critical Access Hospitals,Government - Local,Yes,low,97.0,110.99375875782086,13.993758757820856
+MT,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,107.0,116.12603582351785,9.126035823517853
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,211.0,196.5345200133182,14.4654799866818
+CA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,medium,196.0,172.90537653408722,23.094623465912775
+CO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,169.0,135.52512943304987,33.47487056695013
+MO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,222.0,202.38132450529378,19.618675494706224
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,160.0,165.3285337452417,5.328533745241714
+TN,Acute Care Hospitals,Proprietary,Yes,low,124.0,137.20772000908187,13.207720009081868
+KS,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,116.0,114.18460815663518,1.8153918433648215
+CA,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,264.0,202.71837263397384,61.28162736602616
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,217.0,187.6016089725551,29.398391027444887
+OK,Acute Care Hospitals,Proprietary,Yes,medium,184.0,134.5999911511151,49.40000884888491
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,154.0,187.6016089725551,33.60160897255511
+OK,Acute Care Hospitals,Proprietary,Yes,high,220.0,125.90397088604625,94.09602911395375
+KY,Acute Care Hospitals,Government - Federal,Yes,low,180.0,124.02598575742569,55.97401424257431
+IL,Acute Care Hospitals,Government - State,Yes,high,304.0,196.68454951643093,107.31545048356907
+FL,Acute Care Hospitals,Proprietary,Yes,very high,157.0,131.2771232526659,25.722876747334112
+NY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,152.0,118.875206550742,33.12479344925799
+VA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,185.0,169.75952578278446,15.240474217215535
+UT,Critical Access Hospitals,Voluntary non-profit - Other,Yes,Not reported,122.0,114.02454333518108,7.975456664818921
+MA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,200.0,202.57197178738807,2.5719717873880654
+AL,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,166.0,137.20772000908187,28.792279990918132
+IA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,110.0,116.12603582351785,6.126035823517853
+CO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,176.0,161.37917620472015,14.620823795279847
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,No,low,199.0,137.20772000908187,61.79227999091813
+WY,Critical Access Hospitals,Government - Local,Yes,low,120.0,116.28565183035474,3.7143481696452625
+AR,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,114.0,116.24303886734464,2.2430388673446373
+OH,Acute Care Hospitals,Voluntary non-profit - Private,No,low,159.0,137.20772000908187,21.792279990918132
+FL,Acute Care Hospitals,Proprietary,Yes,very high,138.0,131.2771232526659,6.722876747334112
+AL,Acute Care Hospitals,Government - State,Yes,medium,206.0,167.9625924871215,38.0374075128785
+IL,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,124.0,123.7186884661747,0.2813115338253027
+MI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,96.0,116.12603582351785,20.126035823517853
+CO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,171.0,187.9423164779123,16.9423164779123
+WY,Acute Care Hospitals,Proprietary,Yes,low,142.0,137.20772000908187,4.792279990918132
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,173.0,165.3285337452417,7.671466254758286
+FL,Acute Care Hospitals,Proprietary,Yes,medium,206.0,138.7747069721756,67.22529302782439
+CA,Acute Care Hospitals,Proprietary,No,high,215.0,172.1833320508841,42.816667949115896
+ID,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,190.0,168.77731339917545,21.222686600824545
+CO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,137.0,164.0036105885294,27.003610588529398
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,215.0,192.7272900627876,22.272709937212397
+GA,Critical Access Hospitals,Proprietary,Yes,Not reported,66.0,120.94744519973801,54.94744519973801
+MS,Acute Care Hospitals,Proprietary,Yes,low,181.0,135.61117322053622,45.388826779463784
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,124.0,169.75952578278446,45.759525782784465
+IN,Critical Access Hospitals,Government - Local,Yes,low,100.0,116.91762120246484,16.917621202464844
+TX,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,114.0,113.45738468576437,0.5426153142356327
+KS,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,138.0,114.18460815663518,23.81539184336482
+NE,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,159.0,196.01712588011677,37.017125880116765
+TX,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,107.0,127.02061175441757,20.020611754417573
+FL,Acute Care Hospitals,Proprietary,Yes,high,130.0,144.5606094523753,14.560609452375303
+LA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,94.0,129.1570289610733,35.15702896107331
+MN,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,110.0,116.24303886734464,6.243038867344637
+TN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,245.0,196.5345200133182,48.4654799866818
+TN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,Not reported,179.0,172.391459877151,6.608540122849007
+TX,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,131.0,113.45738468576437,17.542615314235633
+LA,Acute Care Hospitals,Proprietary,Yes,very high,137.0,146.02008289834134,9.020082898341343
+OK,Acute Care Hospitals,Proprietary,Yes,low,164.0,118.85700118883707,45.142998811162926
+IN,Acute Care Hospitals,Government - Local,Yes,medium,172.0,165.3401412702943,6.6598587297056895
+FL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,212.0,177.66260694901302,34.337393050986975
+OR,Critical Access Hospitals,Voluntary non-profit - Church,Yes,low,91.0,121.33880585429534,30.338805854295344
+LA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,213.0,181.1131266156385,31.886873384361508
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,226.0,183.17061693501236,42.82938306498764
+FL,Acute Care Hospitals,Government - Hospital District or Authority,Yes,medium,138.0,160.44458256687125,22.444582566871247
+MO,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,89.0,122.20830304783907,33.20830304783907
+TX,Acute Care Hospitals,Proprietary,Yes,high,126.0,159.87959404883296,33.879594048832956
+IN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,151.0,166.42780758213186,15.427807582131862
+TX,Critical Access Hospitals,Government - Local,No,Not reported,121.0,113.98868476682401,7.011315233175992
+IL,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,132.0,119.82055185334578,12.179448146654224
+CA,Acute Care Hospitals,Proprietary,No,low,158.0,149.98384241948355,8.016157580516449
+AZ,Acute Care Hospitals,Government - Local,No,very high,202.0,198.60974896161312,3.3902510383868787
+CO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,163.0,164.0036105885294,1.0036105885293978
+FL,Acute Care Hospitals,Proprietary,Yes,medium,138.0,138.7747069721756,0.7747069721756077
+MI,Critical Access Hospitals,Voluntary non-profit - Other,Yes,low,102.0,116.12603582351785,14.126035823517853
+MT,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,105.0,116.24303886734464,11.243038867344637
+KS,Critical Access Hospitals,Government - Local,Yes,Not reported,74.0,114.46122720729885,40.46122720729885
+OH,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,112.0,116.24303886734464,4.243038867344637
+NE,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,104.0,115.7256447341432,11.725644734143202
+MS,Acute Care Hospitals,Government - Local,Yes,very high,215.0,183.35398411370613,31.646015886293867
+SD,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,105.0,115.74080361238131,10.740803612381313
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,208.0,155.56428298424078,52.435717015759224
+AL,Acute Care Hospitals,Government - Federal,Yes,medium,116.0,169.75952578278446,53.759525782784465
+GA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,130.0,192.30601530494837,62.306015304948374
+MO,Acute Care Hospitals,Government - Local,Yes,very high,177.0,202.38132450529378,25.381324505293776
+IL,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,168.0,177.9760643599736,9.976064359973606
+TN,Acute Care Hospitals,Proprietary,Yes,high,190.0,167.0576509606516,22.942349039348386
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,190.0,155.56428298424078,34.435717015759224
+NE,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,138.0,169.24213164958303,31.24213164958303
+HI,Critical Access Hospitals,Government - State,Yes,low,82.0,90.08337886910351,8.083378869103512
+WV,Acute Care Hospitals,Proprietary,Yes,low,184.0,137.20772000908187,46.79227999091813
+WA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,142.0,171.19896614926014,29.198966149260144
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,169.0,128.70028240764407,40.29971759235593
+MD,Acute Care Hospitals,Voluntary non-profit - Private,No,medium,232.0,236.5416050482786,4.541605048278598
+UT,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,173.0,162.80447265890328,10.19552734109672
+MN,Acute Care Hospitals,Government - Local,Yes,low,134.0,137.20772000908187,3.207720009081868
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,241.0,196.5345200133182,44.4654799866818
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,232.0,199.21168165335197,32.788318346648026
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,162.0,165.3285337452417,3.328533745241714
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,239.0,226.62493431978982,12.375065680210184
+MO,Critical Access Hospitals,Proprietary,Yes,low,112.0,115.13512466540392,3.1351246654039215
+WV,Critical Access Hospitals,Government - Local,Yes,low,69.0,116.28565183035474,47.28565183035474
+WI,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,134.0,137.53202384391665,3.5320238439166474
+LA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,140.0,181.1131266156385,41.11312661563849
+LA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,115.0,119.04405538109191,4.044055381091908
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,202.0,199.84994008925608,2.15005991074392
+NC,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,192.0,127.6420920798497,64.3579079201503
+TN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,179.0,169.75952578278446,9.240474217215535
+IL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,164.0,177.9760643599736,13.976064359973606
+WI,Acute Care Hospitals,Proprietary,Yes,high,157.0,163.4549554921779,6.454955492177902
+VA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,191.0,196.5345200133182,5.5345200133182
+AL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,Not reported,244.0,172.391459877151,71.608540122849
+OK,Critical Access Hospitals,Voluntary non-profit - Other,Yes,low,103.0,103.78474963497247,0.7847496349724707
+IL,Acute Care Hospitals,Voluntary non-profit - Other,Yes,high,244.0,195.81814754974425,48.18185245025575
+MD,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,236.0,241.103491678118,5.10349167811799
+MO,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,134.0,115.13512466540392,18.86487533459608
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,198.0,169.75952578278446,28.240474217215535
+CA,Acute Care Hospitals,Government - Local,Yes,very high,144.0,202.71837263397384,58.71837263397384
+MO,Critical Access Hospitals,Government - Local,Yes,low,132.0,115.2947406722408,16.705259327759194
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,158.0,155.56428298424078,2.4357170157592236
+CA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,135.0,122.19769584130945,12.802304158690546
+VA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,medium,142.0,133.10155127576567,8.898448724234328
+OH,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,172.0,189.5892068806112,17.589206880611187
+TX,Acute Care Hospitals,Proprietary,Yes,low,153.0,128.70028240764407,24.299717592355933
+ID,Acute Care Hospitals,Proprietary,Yes,medium,126.0,157.67658870643376,31.676588706433762
+LA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,88.0,111.38054851083294,23.380548510832938
+ME,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,212.0,199.5064371487474,12.493562851252591
+WV,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,131.0,116.24303886734464,14.756961132655363
+PA,Acute Care Hospitals,Proprietary,Yes,medium,212.0,165.3103520585531,46.68964794144691
+NY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,110.0,118.875206550742,8.875206550742007
+GA,Acute Care Hospitals,Voluntary non-profit - Private,No,low,191.0,137.65961696287584,53.340383037124155
+TX,Acute Care Hospitals,Proprietary,Yes,medium,142.0,151.4807441782241,9.480744178224114
+CT,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,272.0,196.5345200133182,75.4654799866818
+HI,Acute Care Hospitals,Government - State,Yes,high,155.0,186.26529645406202,31.265296454062025
+LA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,176.0,159.2328482758943,16.7671517241057
+NC,Acute Care Hospitals,Government - Hospital District or Authority,Yes,high,180.0,184.70717310817935,4.707173108179347
+VA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,185.0,196.5345200133182,11.5345200133182
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,175.0,128.70028240764407,46.29971759235593
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,124.0,172.90537653408722,48.905376534087225
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,207.0,226.62493431978982,19.624934319789816
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,198.0,191.8120601717714,6.187939828228593
+AL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,109.0,137.20772000908187,28.207720009081868
+MO,Critical Access Hospitals,Government - Local,Yes,low,104.0,115.2947406722408,11.294740672240806
+MO,Acute Care Hospitals,Government - Local,Yes,medium,212.0,174.97424531811504,37.02575468188496
+TN,Acute Care Hospitals,Proprietary,Yes,very high,136.0,154.85910737300543,18.85910737300543
+WA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,123.0,123.7456994897127,0.745699489712706
+CO,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,160.0,164.0036105885294,4.003610588529398
+NM,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,195.0,231.5825391926943,36.5825391926943
+CO,Acute Care Hospitals,Physician,Yes,low,98.0,135.52512943304987,37.52512943304987
+AR,Acute Care Hospitals,Proprietary,Yes,medium,84.0,158.65880109004277,74.65880109004277
+NM,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,164.0,182.45391205872238,18.45391205872238
+CA,Acute Care - Department of Defense,Department of Defense,Yes,very high,162.0,158.17870415982853,3.821295840171473
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,212.0,196.5345200133182,15.4654799866818
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,178.0,187.6016089725551,9.601608972555113
+OH,Acute Care Hospitals,Voluntary non-profit - Other,No,low,125.0,137.20772000908187,12.207720009081868
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,204.0,187.6016089725551,16.398391027444887
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,187.0,185.6257928296789,1.3742071703211138
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,317.0,199.84994008925608,117.15005991074392
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,188.0,208.14459269411506,20.14459269411506
+OK,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,149.0,158.19642922668893,9.196429226688934
+MN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,194.0,187.6016089725551,6.398391027444887
+VA,Acute Care - Department of Defense,Department of Defense,Yes,medium,158.0,142.72235378868078,15.277646211319222
+GA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,106.0,116.02232720908569,10.022327209085688
+MT,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,89.0,116.24303886734464,27.243038867344637
+ME,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,137.0,126.97483423971312,10.025165760286882
+CO,Acute Care Hospitals,Voluntary non-profit - Church,Yes,low,144.0,137.66139663383623,6.338603366163767
+FL,Acute Care Hospitals,Government - Hospital District or Authority,Yes,high,228.0,175.67371836623275,52.32628163376725
+GA,Acute Care - Department of Defense,Department of Defense,Yes,medium,107.0,147.42676012107404,40.42676012107404
+FL,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,114.0,118.98995499794246,4.989954997942462
+MN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,137.0,137.20772000908187,0.20772000908186783
+TX,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,53.0,113.82906875998712,60.82906875998712
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,197.0,169.75952578278446,27.240474217215535
+IA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,173.0,169.75952578278446,3.240474217215535
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,193.0,187.6016089725551,5.398391027444887
+ME,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,176.0,170.71940503011237,5.28059496988763
+MS,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,91.0,96.93846189941516,5.9384618994151595
+OK,Critical Access Hospitals,Government - Local,Yes,low,78.0,104.57279863979889,26.57279863979889
+IN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,114.0,133.87600180842927,19.876001808429265
+KY,Critical Access Hospitals,Government - Local,Yes,low,93.0,116.28565183035474,23.285651830354738
+GA,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,120.0,116.02232720908569,3.977672790914312
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,114.0,187.6016089725551,73.60160897255511
+MO,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,111.0,119.12532828970531,8.125328289705308
+OK,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,140.0,140.1231218205283,0.12312182052829712
+OK,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,77.0,107.03991086986953,30.03991086986953
+TX,Acute Care Hospitals,Proprietary,Yes,high,116.0,159.87959404883296,43.879594048832956
+VA,Acute Care Hospitals,Proprietary,Yes,low,120.0,137.20772000908187,17.207720009081868
+KS,Acute Care Hospitals,Proprietary,Yes,high,148.0,177.6147465631037,29.614746563103694
+WV,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,106.0,137.20772000908187,31.207720009081868
+MI,Acute Care Hospitals,Proprietary,Yes,medium,156.0,158.65880109004277,2.658801090042772
+NE,Critical Access Hospitals,Voluntary non-profit - Church,Yes,low,118.0,115.60864169031642,2.391358309683582
+AR,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,97.0,137.20772000908187,40.20772000908187
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,137.0,151.39438108507042,14.394381085070421
+KY,Acute Care Hospitals,Voluntary non-profit - Church,Yes,low,128.0,137.20772000908187,9.207720009081868
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,132.0,172.90537653408722,40.905376534087225
+MA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,high,283.0,227.4030749805391,55.59692501946091
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,188.0,196.5345200133182,8.5345200133182
+AR,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,88.0,116.12603582351785,28.126035823517853
+NY,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,112.0,118.875206550742,6.875206550742007
+MN,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,124.0,116.12603582351785,7.873964176482147
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,346.0,196.5345200133182,149.4654799866818
+OK,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,99.0,99.97745895922381,0.9774589592238101
+CT,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,154.0,196.5345200133182,42.5345200133182
+IN,Critical Access Hospitals,Voluntary non-profit - Church,Yes,low,104.0,116.91762120246484,12.917621202464844
+FL,Acute Care Hospitals,Government - State,Yes,very high,151.0,191.98813036685303,40.98813036685303
+OH,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,156.0,187.6016089725551,31.601608972555113
+ME,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,167.0,132.15162077823393,34.848379221766066
+UT,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,130.0,127.19140560157535,2.8085943984246455
+IL,Acute Care Hospitals,Voluntary non-profit - Church,Yes,low,122.0,144.2167733391892,22.21677333918919
+CO,Acute Care - Department of Defense,Department of Defense,Yes,high,129.0,158.80772152328697,29.807721523286972
+IL,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,219.0,177.9760643599736,41.023935640026394
+NV,Acute Care Hospitals,Proprietary,Yes,very high,117.0,154.85910737300543,37.85910737300543
+GA,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,155.0,173.16526548464546,18.16526548464546
+MO,Critical Access Hospitals,Government - Local,Yes,low,111.0,115.2947406722408,4.294740672240806
+ID,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,168.0,195.5523076297092,27.55230762970919
+CA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,117.0,149.98384241948355,32.98384241948355
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,158.0,165.3285337452417,7.328533745241714
+MI,Acute Care Hospitals,Voluntary non-profit - Church,Yes,Not reported,162.0,172.391459877151,10.391459877150993
+OH,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,213.0,169.75952578278446,43.240474217215535
+WI,Acute Care Hospitals,Voluntary non-profit - Other,Yes,medium,133.0,168.55058484583884,35.55058484583884
+CO,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,109.0,135.52512943304987,26.52512943304987
+CT,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,194.0,187.6016089725551,6.398391027444887
+MI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,199.0,196.5345200133182,2.4654799866817996
+ND,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,104.0,110.2240365164473,6.224036516447299
+WI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,122.0,116.4503396583526,5.549660341647396
+TN,Acute Care Hospitals,Proprietary,Yes,medium,132.0,158.65880109004277,26.658801090042772
+TX,Acute Care Hospitals,Government - Local,Yes,medium,195.0,165.3285337452417,29.671466254758286
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,226.0,202.71837263397384,23.281627366026157
+CO,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,211.0,179.92959768795777,31.070402312042233
+OR,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,131.0,120.62983274876574,10.370167251234264
+FL,Acute Care Hospitals,Proprietary,Yes,medium,148.0,138.7747069721756,9.225293027824392
+NY,Acute Care Hospitals,Government - Local,Yes,medium,228.0,199.84994008925608,28.15005991074392
+PA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,164.0,185.6257928296789,21.625792829678886
+MN,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,131.0,187.6016089725551,56.60160897255511
+OR,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,116.0,141.83282869473481,25.832828694734815
+FL,Acute Care Hospitals,Proprietary,Yes,medium,124.0,138.7747069721756,14.774706972175608
+MS,Acute Care Hospitals,Proprietary,Yes,low,96.0,135.61117322053622,39.611173220536216
+KS,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,105.0,114.18460815663518,9.184608156635178
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,198.0,196.5345200133182,1.4654799866817996
+CA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,145.0,122.19769584130945,22.802304158690546
+UT,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,188.0,180.12397617530604,7.876023824693959
+NJ,Acute Care Hospitals,Proprietary,Yes,medium,176.0,158.65880109004277,17.341198909957228
+TX,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,101.0,128.70028240764407,27.700282407644067
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,183.0,202.71837263397384,19.718372633973843
+OK,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,96.0,107.03991086986953,11.03991086986953
+CA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,107.0,121.36871995757723,14.368719957577227
+TX,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,130.0,128.70028240764407,1.2997175923559325
+LA,Acute Care Hospitals,Government - Hospital District or Authority,Yes,medium,132.0,160.86648323552322,28.86648323552322
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,170.0,202.71837263397384,32.71837263397384
+MA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,159.0,202.57197178738807,43.571971787388065
+FL,Acute Care Hospitals,Proprietary,Yes,high,196.0,144.5606094523753,51.4393905476247
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,133.0,199.84994008925608,66.84994008925608
+MT,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,110.0,116.12603582351785,6.126035823517853
+TX,Critical Access Hospitals,Voluntary non-profit - Other,Yes,low,95.0,113.45738468576437,18.457384685764367
+AL,Acute Care Hospitals,Government - Hospital District or Authority,Yes,low,181.0,137.20772000908187,43.79227999091813
+MO,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,117.0,115.13512466540392,1.8648753345960785
+WV,Critical Access Hospitals,Government - Local,Yes,low,108.0,116.28565183035474,8.285651830354738
+HI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,51.0,94.69285052128883,43.69285052128883
+DE,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,235.0,186.44312593822565,48.55687406177435
+NH,Acute Care Hospitals,Proprietary,Yes,high,136.0,153.36131342021983,17.36131342021983
+RI,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,298.0,232.97550077126496,65.02449922873504
+MT,Acute Care Hospitals,Voluntary non-profit - Church,Yes,medium,155.0,169.75952578278446,14.759525782784465
+MN,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,129.0,116.12603582351785,12.873964176482147
+NJ,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,202.0,169.75952578278446,32.240474217215535
+TX,Acute Care Hospitals,Proprietary,Yes,low,106.0,128.70028240764407,22.700282407644067
+TX,Acute Care Hospitals,Proprietary,Yes,low,200.0,128.70028240764407,71.29971759235593
+WV,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,78.0,116.12603582351785,38.12603582351785
+NY,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,235.0,199.84994008925608,35.15005991074392
+NC,Acute Care Hospitals,Voluntary non-profit - Other,Yes,high,236.0,193.70002074126964,42.29997925873036
+MI,Acute Care Hospitals,Voluntary non-profit - Private,No,medium,174.0,169.75952578278446,4.240474217215535
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,191.0,192.7272900627876,1.7272900627876027
+OK,Acute Care Hospitals,Voluntary non-profit - Private,Yes,low,124.0,117.75916876537799,6.240831234622007
+WA,Acute Care Hospitals,Voluntary non-profit - Church,Yes,very high,254.0,197.97396037979388,56.02603962020612
+NC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,250.0,193.14853736210392,56.85146263789608
+VT,Critical Access Hospitals,Voluntary non-profit - Private,Yes,Not reported,133.0,129.47867587899165,3.521324121008348
+TX,Acute Care Hospitals,Proprietary,Yes,low,154.0,128.70028240764407,25.299717592355933
+IL,Acute Care Hospitals,Voluntary non-profit - Other,Yes,high,229.0,195.81814754974425,33.18185245025575
+TX,Acute Care Hospitals,Proprietary,Yes,low,114.0,128.70028240764407,14.700282407644067
+IN,Acute Care Hospitals,Voluntary non-profit - Church,Yes,high,138.0,184.2698907719025,46.26989077190251
+VA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,138.0,116.12603582351785,21.873964176482147
+SC,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,103.0,196.12192739736494,93.12192739736494
+KS,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,111.0,114.18460815663518,3.1846081566351785
+PA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,118.0,129.46843956280713,11.468439562807134
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,172.0,192.7272900627876,20.727290062787603
+CA,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,256.0,192.7272900627876,63.2727099372124
+CA,Acute Care Hospitals,Proprietary,Yes,very high,193.0,174.11871542358531,18.881284576414686
+NH,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,142.0,144.1215380893689,2.1215380893688973
+CO,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,121.0,119.02110658313062,1.9788934168693828
+OK,Critical Access Hospitals,Government - Local,Yes,low,110.0,104.57279863979889,5.42720136020111
+OK,Acute Care Hospitals,Voluntary non-profit - Other,Yes,low,138.0,118.22856819084754,19.77143180915246
+IN,Acute Care Hospitals,Proprietary,Yes,low,179.0,133.87600180842927,45.123998191570735
+GA,Critical Access Hospitals,Government - Hospital District or Authority,No,low,132.0,116.57793277731196,15.422067222688042
+MD,Acute Care Hospitals,Voluntary non-profit - Private,No,high,209.0,265.5769628676238,56.57696286762382
+OK,Acute Care Hospitals,Voluntary non-profit - Private,Yes,Not reported,156.0,167.365409532682,11.365409532682008
+AZ,Acute Care Hospitals,Voluntary non-profit - Other,Yes,high,219.0,192.25313546723658,26.746864532763425
+TX,Acute Care Hospitals,Proprietary,Yes,very high,129.0,147.38958265718273,18.38958265718273
+SD,Critical Access Hospitals,Government - Local,Yes,low,79.0,115.9004196192182,36.9004196192182
+AR,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,103.0,116.12603582351785,13.126035823517853
+MO,Acute Care Hospitals,Proprietary,Yes,medium,178.0,158.60956591118708,19.390434088812924
+CA,Acute Care Hospitals,Voluntary non-profit - Church,No,medium,135.0,172.90537653408722,37.905376534087225
+OH,Acute Care Hospitals,Government - Local,Yes,low,152.0,137.20772000908187,14.792279990918132
+MA,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,164.0,135.16194427398457,28.838055726015426
+MO,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,131.0,119.12532828970531,11.874671710294692
+WI,Critical Access Hospitals,Voluntary non-profit - Private,Yes,low,108.0,116.4503396583526,8.450339658352604
+NY,Acute Care Hospitals,Voluntary non-profit - Other,Yes,very high,159.0,226.62493431978982,67.62493431978982
+OR,Critical Access Hospitals,Government - Hospital District or Authority,Yes,low,110.0,113.59492744674886,3.594927446748855
+GA,Acute Care Hospitals,Government - Hospital District or Authority,No,medium,168.0,174.46393211517773,6.463932115177727
+TX,Critical Access Hospitals,Government - Hospital District or Authority,Yes,Not reported,104.0,113.82906875998712,9.829068759987123
+AR,Acute Care Hospitals,Voluntary non-profit - Private,Yes,medium,139.0,169.75952578278446,30.759525782784465
+TX,Acute Care Hospitals,Proprietary,Yes,low,178.0,128.70028240764407,49.29971759235593
+OR,Acute Care Hospitals,Voluntary non-profit - Private,Yes,high,198.0,189.6015183386946,8.398481661305397
+AR,Acute Care Hospitals,Voluntary non-profit - Private,Yes,very high,242.0,196.5345200133182,45.4654799866818

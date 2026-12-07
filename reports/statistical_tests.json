@@ -1,0 +1,56 @@
+{
+  "ed_time_by_volume_kruskal_wallis": {
+    "statistic": 1641.4371700902539,
+    "p_value": 0.0,
+    "epsilon_squared": 0.4366836807276796,
+    "groups": {
+      "high": {
+        "n": 549,
+        "median_minutes": 190.0
+      },
+      "low": {
+        "n": 1597,
+        "median_minutes": 120.0
+      },
+      "medium": {
+        "n": 908,
+        "median_minutes": 164.5
+      },
+      "very high": {
+        "n": 702,
+        "median_minutes": 193.5
+      }
+    },
+    "minimum_group_size": 20
+  },
+  "ed_time_by_hospital_type_kruskal_wallis": {
+    "statistic": 1452.195197521777,
+    "p_value": 0.0,
+    "epsilon_squared": 0.355963475091256,
+    "groups": {
+      "Acute Care - Department of Defense": {
+        "n": 31,
+        "median_minutes": 138.0
+      },
+      "Acute Care Hospitals": {
+        "n": 2783,
+        "median_minutes": 170.0
+      },
+      "Critical Access Hospitals": {
+        "n": 1263,
+        "median_minutes": 114.0
+      }
+    },
+    "minimum_group_size": 20
+  },
+  "ed_time_vs_left_before_seen_spearman": {
+    "paired_facilities": 3756,
+    "rho": 0.5546571358760837,
+    "p_value": 4.657388287372241e-302
+  },
+  "interpretation_limits": [
+    "The data are cross-sectional facility reports, not causal evidence.",
+    "P-values do not adjust for case mix, local demand, measure exclusions, or multiple operational comparisons.",
+    "Missing and suppressed values are excluded rather than interpreted as zero."
+  ]
+}

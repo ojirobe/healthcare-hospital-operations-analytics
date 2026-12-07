@@ -1,0 +1,5 @@
+ed_volume_category,facilities,reporting_ed_time,median_ed_minutes,median_left_before_seen_pct
+high,551,549,190.0,2.0
+low,1643,1597,120.0,1.0
+medium,914,908,164.5,2.0
+very high,703,702,193.5,2.0
