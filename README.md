@@ -1,5 +1,7 @@
 # Healthcare & Hospital Operations Analytics
 
+**Live dashboard:** [healthcare-hospital-operations-analytics-ojirobe.streamlit.app](https://healthcare-hospital-operations-analytics-ojirobe.streamlit.app/)
+
 Project 5 of a five-project analytics portfolio. This repository implements a reproducible hospital-operations workflow using official CMS Care Compare data, SQL, statistical testing, a carefully bounded predictive model, an aggregate Streamlit dashboard, and automated tests.
 
 > Public facility-level analysis only. This project contains no patient records or protected health information. It is not clinical guidance, a hospital ranking, or a basis for care, staffing, reimbursement, or regulatory decisions.
